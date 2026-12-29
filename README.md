@@ -11,18 +11,22 @@
 </div>
 
 ---
-
 <h2 align="center">Profile</h2>
 
-<a href="https://xenq-dev.github.io/XenQ-Dev/"><img src="assets/about.svg" align="right" width="48%" alt="An ASCII eye following a mouse cursor. Click to open the live version."></a>
-
+<table>
+<tr>
+<td width="50%" valign="middle">
 Final-year Computer Science and Engineering student at NMAMIT, Nitte.
-
+<br><br>
 I design and develop software from initial architecture to release, with a focus on maintainable code, reliable performance and considered user experience.
+</td>
+<td width="50%" valign="middle" align="center">
+<a href="https://xenq-dev.github.io/XenQ-Dev/"><img src="assets/about.svg" width="100%" alt="An ASCII eye following a mouse cursor. Click to open the live version."></a>
+<br><sub>Select the eye to open the interactive version.</sub>
+</td>
+</tr>
+</table>
 
-<sub>Select the eye to open the interactive version.</sub>
-
-<br clear="both">
 
 <h2 align="center">Engineering Portfolio</h2>
 
