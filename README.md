@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Two ASCII hands reach for each other and a supernova bursts between their fingertips">
 
-# Gagan Naik (XenQ)
+# Gagan Naik Aka XenQ
 
 ### Software Engineer | Full-Stack Systems and Applied Machine Learning
 
