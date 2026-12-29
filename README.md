@@ -16,7 +16,7 @@
 <table>
 <tr>
 <td width="50%" valign="middle">
-Final-year Computer Science and Engineering student at NMAMIT, Nitte.
+Final-year Computer Science and Engineering student at NMAMIT.
 <br><br>
 I design and develop software from initial architecture to release, with a focus on maintainable code, reliable performance and considered user experience.
 </td>
