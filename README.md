@@ -23,8 +23,9 @@ Final-year Computer Science and Engineering student at NMAMIT.
 I design and develop software from initial architecture to release, with a focus on maintainable code, reliable performance and considered user experience.
 </td>
 <td width="50%" valign="middle" align="center">
-<a href="https://xenq-dev.github.io/XenQ-Dev/"><img src="assets/about.svg" width="100%" alt="An ASCII eye following a mouse cursor. Click to open the live version."></a>
-<br><sub>Select the eye to open the interactive version.</sub>
+
+<img src="assets/about.svg" width="100%" alt="An ASCII portrait with hair moving in a light breeze">
+
 </td>
 </tr>
 </table>
